@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your name Here - Minimalist Web Resume</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="layout-wrapper">
+    
+    <!-- Fixed Sidebar -->
+    <aside class="side-nav">
+      <div class="avatar-box">
+        <img src="profile-placeholder.png" alt="Your name Here">
+      </div>
+      <h1 class="nav-name">Your name Here</h1>
+      <p class="nav-title">Software Engineer & Designer</p>
+
+      <div class="contact-details">
+        <p>✉️ ledigital@gmail.com</p>
+        <p>📞 +639619372952</p>
+        <p>🌐 @ledigital</p>
+        <p>📍 City, Country</p>
+      </div>
+
+      <nav class="sidebar-links">
+        <a href="#summary">Summary</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+      </nav>
+
+      <button onclick="window.print()" class="btn-print">Print PDF</button>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="main-body">
+      
+      <section class="content-card" id="summary">
+        <h2 class="card-title">Professional Summary</h2>
+        <p class="summary-text">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum.
+        </p>
+      </section>
+
+      <section class="content-card" id="skills">
+        <h2 class="card-title">Technical Skills</h2>
+        <div class="pill-group">
+          <span class="pill">HTML5 & CSS3</span>
+          <span class="pill">JavaScript</span>
+          <span class="pill">UI/UX Systems</span>
+          <span class="pill">Git & Version Control</span>
+          <span class="pill">Workflow Automation</span>
+          <span class="pill">Technical Writing</span>
+        </div>
+      </section>
+
+      <section class="content-card" id="experience">
+        <h2 class="card-title">Work Experience</h2>
+        
+        <div class="exp-row">
+          <div class="exp-head">
+            <h3>Job Title Here</h3>
+            <span class="exp-date">Month Year – Present</span>
+          </div>
+          <p class="company-sub">Company Name &bull; Location</p>
+          <ul class="exp-list">
+            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.</li>
+            <li>Tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam.</li>
+            <li>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.</li>
+          </ul>
+        </div>
+
+        <div class="exp-row">
+          <div class="exp-head">
+            <h3>Job Title Here</h3>
+            <span class="exp-date">Month Year – Month Year</span>
+          </div>
+          <p class="company-sub">Company Name &bull; Location</p>
+          <ul class="exp-list">
+            <li>Curabitur sodales ligula in libero sed dignissim lacinia nunc.</li>
+            <li>Pellentesque habitant morbi tristique senectus et netus et malesuada fames.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="content-card" id="education">
+        <h2 class="card-title">Education & Certifications</h2>
+        <div class="exp-row">
+          <div class="exp-head">
+            <h3>BS in Computer Science</h3>
+            <span class="exp-date">Year – Year</span>
+          </div>
+          <p class="company-sub">University / Institution Name</p>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+</body>
+</html>
