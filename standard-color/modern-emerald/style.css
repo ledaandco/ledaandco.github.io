@@ -1,0 +1,135 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0fdf4;
+    color: #0f172a;
+    padding: 40px 15px;
+  }
+  
+  .resume-container {
+    max-width: 780px;
+    background: #ffffff;
+    margin: 0 auto;
+    padding: 45px 50px;
+    box-shadow: 0 4px 20px rgba(15, 118, 110, 0.08);
+    border-top: 6px solid #0f766e;
+  }
+  
+  .resume-header {
+    margin-bottom: 25px;
+  }
+  
+  .candidate-name {
+    font-size: 28px;
+    font-weight: 900;
+    color: #0f766e;
+    letter-spacing: 1.2px;
+    margin-bottom: 4px;
+  }
+  
+  .job-title {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: #0d9488;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-bottom: 12px;
+  }
+  
+  .contact-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 11.5px;
+    color: #334155;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #ccfbf1;
+  }
+  
+  .resume-section {
+    margin-bottom: 22px;
+  }
+  
+  .section-title {
+    font-size: 13.5px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    color: #0f766e;
+    margin-bottom: 4px;
+  }
+  
+  .divider {
+    height: 2px;
+    background: linear-gradient(90deg, #0f766e 0%, #14b8a6 100%);
+    margin-bottom: 10px;
+    border-radius: 1px;
+  }
+  
+  .objective-text {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #1e293b;
+  }
+  
+  .skills-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  
+  .skill-badge {
+    background-color: #f0fdf4;
+    color: #0f766e;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 4px;
+    border: 1px solid #99f6e4;
+  }
+  
+  .job-item {
+    margin-bottom: 14px;
+  }
+  
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    font-weight: 700;
+    color: #0f172a;
+  }
+  
+  .job-meta {
+    font-size: 11px;
+    color: #475569;
+    margin-top: 1px;
+    margin-bottom: 5px;
+  }
+  
+  .bullet-points {
+    padding-left: 18px;
+  }
+  
+  .bullet-points li {
+    font-size: 11.5px;
+    line-height: 1.45;
+    margin-bottom: 3px;
+    color: #1e293b;
+  }
+  
+  @media print {
+    body {
+      background: white;
+      padding: 0;
+    }
+    .resume-container {
+      box-shadow: none;
+      padding: 0;
+      width: 100%;
+    }
+  }
