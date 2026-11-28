@@ -1,0 +1,184 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background-color: #0f172a;
+    color: #f8fafc;
+    line-height: 1.6;
+  }
+  
+  .catalog-header {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    border-bottom: 1px solid #334155;
+    padding: 60px 20px;
+    text-align: center;
+  }
+  
+  .brand-logo {
+    font-size: 36px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #38bdf8;
+    margin-bottom: 10px;
+  }
+  
+  .tagline {
+    font-size: 16px;
+    color: #94a3b8;
+    margin-bottom: 25px;
+  }
+  
+  .catalog-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+  }
+  
+  .category-section {
+    margin-bottom: 50px;
+  }
+  
+  .category-title {
+    font-size: 22px;
+    color: #f1f5f9;
+    margin-bottom: 6px;
+    border-left: 4px solid #38bdf8;
+    padding-left: 12px;
+  }
+  
+  .category-desc {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 24px;
+    padding-left: 16px;
+  }
+  
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+  }
+  
+  .template-card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 24px;
+    position: relative;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+  }
+  
+  .template-card:hover {
+    transform: translateY(-4px);
+    border-color: #38bdf8;
+  }
+  
+  .card-badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    background: #334155;
+    color: #38bdf8;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+  }
+  
+  .color-navy { color: #60a5fa; background: #1e3a8a; }
+  .color-emerald { color: #34d399; background: #064e3b; }
+  .color-burgundy { color: #f472b6; background: #831843; }
+  .color-premium { color: #c084fc; background: #581c87; }
+  
+  .template-card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #f8fafc;
+  }
+  
+  .template-card p {
+    font-size: 13px;
+    color: #94a3b8;
+    margin-bottom: 20px;
+    min-height: 40px;
+  }
+  
+  .card-actions {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .btn {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-align: center;
+    transition: all 0.2s ease;
+  }
+  
+  .btn-outline {
+    border: 1px solid #38bdf8;
+    color: #38bdf8;
+    flex: 1;
+  }
+  
+  .btn-outline:hover {
+    background: rgba(56, 189, 248, 0.1);
+  }
+  
+  .btn-solid, .btn-primary {
+    background: #0284c7;
+    color: #ffffff;
+    flex: 1;
+  }
+  
+  .btn-solid:hover, .btn-primary:hover {
+    background: #0369a1;
+  }
+  
+  .dfy-banner {
+    background: linear-gradient(135deg, #1e1b4b 0%, #312e81 100%);
+    border: 1px solid #4338ca;
+    border-radius: 16px;
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 60px;
+  }
+  
+  .dfy-banner h2 {
+    font-size: 24px;
+    margin-bottom: 12px;
+  }
+  
+  .dfy-banner p {
+    font-size: 14px;
+    color: #c7d2fe;
+    max-width: 700px;
+    margin: 0 auto 24px auto;
+  }
+  
+  .btn-large {
+    background: #6366f1;
+    color: #ffffff;
+    padding: 12px 28px;
+    font-size: 15px;
+  }
+  
+  .btn-large:hover {
+    background: #4f46e5;
+  }
+  
+  .catalog-footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 12px;
+    color: #64748b;
+    border-top: 1px solid #1e293b;
+  }

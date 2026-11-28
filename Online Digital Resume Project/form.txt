@@ -1,0 +1,38 @@
+=====================================================
+  DONE-FOR-YOU LIVE WEB RESUME INTAKE FORM
+=====================================================
+
+Thank you for your order! Please complete the details below so I can build your web resume:
+
+1. DESIRED TEMPLATE STYLE:
+   [ ] Classic Centered Header (Monochrome)
+   [ ] Modern Left-Aligned Minimalist (Monochrome)
+   [ ] Two-Column Sidebar (Monochrome)
+   [ ] Corporate Navy (Color)
+   [ ] Modern Emerald (Color)
+   [ ] Creative Burgundy (Color)
+   [ ] Dark Developer (Interactive Web)
+   [ ] Clean Minimalist (Interactive Web)
+   [ ] Creative Portfolio (Interactive Web)
+
+2. PERSONAL & CONTACT DETAILS:
+   • Full Name:
+   • Professional Title (e.g., Software Engineer / Admin Specialist):
+   • Email Address:
+   • Phone Number:
+   • Location (City, Country):
+   • LinkedIn / Social / GitHub Links:
+
+3. CONTENT DETAILS:
+   • Professional Summary / Objective:
+   • Technical / Core Skills:
+   • Work Experience (Job Titles, Companies, Dates, Bullet Points):
+   • Education (Degree, School, Graduation Year):
+   • Certifications & Achievements:
+
+4. PROFILE PHOTO (Optional for Sidebar / Web layouts):
+   • Attach high-resolution headshot (.png or .jpg).
+
+5. GITHUB USERNAME (Optional):
+   • If you want the site hosted under your own GitHub account, provide your username. 
+     (Otherwise, it will be hosted at ledzendary.github.io/your-name).
